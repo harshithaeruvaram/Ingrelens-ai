@@ -1,0 +1,7 @@
+Model,accuracy,precision,recall,f1
+Logistic Regression,0.901,0.907,0.895,0.9
+XGBoost,0.894,0.904,0.889,0.896
+SVM,0.887,0.894,0.882,0.887
+Random Forest,0.859,0.876,0.847,0.859
+Decision Tree,0.807,0.814,0.806,0.809
+KNN,0.805,0.82,0.802,0.808
